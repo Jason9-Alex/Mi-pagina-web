@@ -1,0 +1,66 @@
+{
+  "name": "Jason",
+  "headerTaglineOne": "Hola 👋",
+  "headerTaglineTwo": "Soy Jason",
+  "headerTaglineThree": "Estudiante de Computación Científica",
+  "headerTaglineFour": "en la UNMSM, Lima, Perú.",
+  "showCursor": true,
+  "showBlog": true,
+  "darkMode": true,
+  "showResume": true,
+  "socials": [
+     {
+      "id": "1",
+      "title": "Github",
+      "link": "https://github.com/Jason9-Alex"
+    },
+    {
+      "id": "2",
+      "title": "LinkedIn",
+      "link": "https://www.linkedin.com/in/jason-alex-limaymanta-curo-356521275/"
+    },
+    {
+      "id": "3",
+      "title": "X",
+      "link": "https://x.com/windos100z"
+    },
+    { "id": "4", "title": "Email", "link": "jason.limaymanta@unmsm.edu.pe" }
+  ],
+  "projects": [
+ {
+      "id": "1",
+      "title": "Steam Pink ",
+      "description": "Pagina web de videojuegos",
+      "url": "https://ktthyrn.github.io/PINKSTEAM/"
+    }
+  ],
+
+  "services": [
+    {
+      "id": "1",
+      "title": "Desarrollo en Python",
+      "description": "Automatización, análisis de datos y más."
+    },
+    {
+      "id": "2",
+      "title": "C++",
+      "description": "Resolución de problemas computacionales y algoritmos."
+    }
+  ],
+  "aboutpara": "",
+  "resume": {
+    "tagline": "Estudiante de Computación Científica",
+    "description": "Estudio en la Universidad Nacional Mayor de San Marcos, Facultad de Matemáticas.",
+    "experiences": [
+     
+    ],
+    "education": {
+      "universityName": "Universidad Nacional Mayor de San Marcos",
+      "universityDate": "2023- Presente",
+      "universityPara": "Carrera de Computación Científica."
+    },
+    "languages": ["Python", "C++", "Español", "Inglés"],
+    "frameworks": [],
+    "others": []
+  }
+}
